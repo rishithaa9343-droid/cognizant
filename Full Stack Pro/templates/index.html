@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusPass - Department Event Ticket Booking Portal</title>
+  <meta name="description" content="Online ticket booking portal for internal department events with Student & Admin Login. Built with React JS and Python.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS Design System -->
+  <link rel="stylesheet" href="/static/css/styles.css">
+
+  <!-- React 18 & ReactDOM UMD Libraries -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+
+  <!-- Babel Standalone for Browser-side JSX Transpilation -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Load Component Scripts in Dependency Order -->
+  <script type="text/babel" src="/static/js/components/Header.js"></script>
+  <script type="text/babel" src="/static/js/components/AuthModal.js"></script>
+  <script type="text/babel" src="/static/js/components/EventModal.js"></script>
+  <script type="text/babel" src="/static/js/components/MyBookings.js"></script>
+  <script type="text/babel" src="/static/js/components/AdminDashboard.js"></script>
+  <script type="text/babel" src="/static/js/components/EventSelector.js"></script>
+  <script type="text/babel" src="/static/js/components/EventDetails.js"></script>
+  <script type="text/babel" src="/static/js/components/BookingForm.js"></script>
+  <script type="text/babel" src="/static/js/components/BookingSummary.js"></script>
+  <script type="text/babel" src="/static/js/components/Notification.js"></script>
+
+  <!-- Main React App Script -->
+  <script type="text/babel" src="/static/js/App.js"></script>
+</body>
+</html>
